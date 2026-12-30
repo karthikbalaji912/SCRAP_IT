@@ -1,0 +1,540 @@
+{
+  "users": [
+    {
+      "id": 1,
+      "name": "Aditya Kumar",
+      "role": "Scrap Manager",
+      "email": "admin@scrapit.com",
+      "phone": "+91 98765 43210",
+      "business": "Kumar Scrap Traders",
+      "gst": "33ABCDE1234F1Z5",
+      "address": "123, Green Street, Chennai, Tamil Nadu – 600001",
+      "passwordHash": "scrypt$4be69b26eea637e3459b2ef46c9bba27$b09e02cca36d6f05e096b9fa8a27fbd3aee1435cda47b3c6c49c2e23fb0c02c2ecd4230fcc717893c748fadbd76f503c15166f9658a79d08d23ce1ab3c767250",
+      "accountType": "individual",
+      "lastLoginAt": "2026-12-30T04:22:53.637Z"
+    },
+    {
+      "id": 2,
+      "name": "Karthik Balaji",
+      "role": "Scrap Manager",
+      "accountType": "individual",
+      "organizationName": "",
+      "email": "karthikbalaji912@gmail.com",
+      "phone": "",
+      "business": "",
+      "gst": "",
+      "address": "",
+      "passwordHash": "scrypt$cc23a36ae27f305c73dcb3a77dbe7ce2$7a025ff9603128d2ddaf25d4f81f898c0d86318a3ad23dccf5812796dca3e0c71eb0342eebce985b1951b8b80f7169b02676e9838605ee5c5f4d765a7d9708c9"
+    },
+    {
+      "id": 3,
+      "name": "KAMALESH",
+      "role": "Organization Admin",
+      "accountType": "organization",
+      "organizationName": "NAYARUVI",
+      "email": "kamalesh@example.com",
+      "phone": "",
+      "business": "NAYARUVI",
+      "gst": "",
+      "address": "",
+      "passwordHash": "scrypt$19c9f70155fca72eb37cf912677c2e3a$7f5018924e6c7eea9e55a67cfb99c28522184740a5a9924635bf33c50f13c661ea495b5584ca7b4350fdbe64ac09c0ea4a43035037e1fda96860875b88a49ac4"
+    }
+  ],
+  "tokens": {
+    "a38e4dec57fb0d99a5c4cef0f8249ed52a1d16ad2cc3d025": {
+      "userId": 3,
+      "createdAt": 1798604545846,
+      "expiresAt": 1801196545846
+    },
+    "aa8e7192d76c6f620bf4eb29e88ebbccfa3a30e7a97d090a": {
+      "userId": 1,
+      "createdAt": 1798604545846,
+      "expiresAt": 1801196545846
+    }
+  },
+  "inventory": [
+    {
+      "id": "inv1",
+      "material": "Aluminium",
+      "category": "Non-Ferrous Metal",
+      "quantity": 2,
+      "pricePerKg": 180,
+      "estimatedValue": 360,
+      "date": "12 May 2026",
+      "image": null,
+      "confidence": 94,
+      "userId": 1,
+      "unit": "kg",
+      "baseUnit": "kg",
+      "normalizedQty": 2,
+      "purchaseRate": null,
+      "purchaseCost": null,
+      "supplierId": null,
+      "supplierName": "",
+      "purchaseDate": "",
+      "notes": "",
+      "createdAt": "2026-12-30T04:22:25.845Z",
+      "updatedAt": "2026-12-30T04:22:25.845Z"
+    },
+    {
+      "id": "inv2",
+      "material": "Copper",
+      "category": "Non-Ferrous Metal",
+      "quantity": 1.5,
+      "pricePerKg": 720,
+      "estimatedValue": 1080,
+      "date": "10 May 2026",
+      "image": null,
+      "confidence": 92,
+      "userId": 1,
+      "unit": "kg",
+      "baseUnit": "kg",
+      "normalizedQty": 1.5,
+      "purchaseRate": null,
+      "purchaseCost": null,
+      "supplierId": null,
+      "supplierName": "",
+      "purchaseDate": "",
+      "notes": "",
+      "createdAt": "2026-12-30T04:22:25.846Z",
+      "updatedAt": "2026-12-30T04:22:25.846Z"
+    },
+    {
+      "id": "inv3",
+      "material": "Iron",
+      "category": "Ferrous Metal",
+      "quantity": 5,
+      "pricePerKg": 40,
+      "estimatedValue": 200,
+      "date": "08 May 2026",
+      "image": null,
+      "confidence": 90,
+      "userId": 1,
+      "unit": "kg",
+      "baseUnit": "kg",
+      "normalizedQty": 5,
+      "purchaseRate": null,
+      "purchaseCost": null,
+      "supplierId": null,
+      "supplierName": "",
+      "purchaseDate": "",
+      "notes": "",
+      "createdAt": "2026-12-30T04:22:25.846Z",
+      "updatedAt": "2026-12-30T04:22:25.846Z"
+    },
+    {
+      "id": "inv4",
+      "material": "Plastic",
+      "category": "Plastic",
+      "quantity": 3,
+      "pricePerKg": 30,
+      "estimatedValue": 90,
+      "date": "07 May 2026",
+      "image": null,
+      "confidence": 91,
+      "userId": 1,
+      "unit": "kg",
+      "baseUnit": "kg",
+      "normalizedQty": 3,
+      "purchaseRate": null,
+      "purchaseCost": null,
+      "supplierId": null,
+      "supplierName": "",
+      "purchaseDate": "",
+      "notes": "",
+      "createdAt": "2026-12-30T04:22:25.846Z",
+      "updatedAt": "2026-12-30T04:22:25.846Z"
+    },
+    {
+      "id": "inv5",
+      "material": "Paper",
+      "category": "Paper",
+      "quantity": 8,
+      "pricePerKg": 15,
+      "estimatedValue": 120,
+      "date": "05 May 2026",
+      "image": null,
+      "confidence": 89,
+      "userId": 1,
+      "unit": "kg",
+      "baseUnit": "kg",
+      "normalizedQty": 8,
+      "purchaseRate": null,
+      "purchaseCost": null,
+      "supplierId": null,
+      "supplierName": "",
+      "purchaseDate": "",
+      "notes": "",
+      "createdAt": "2026-12-30T04:22:25.846Z",
+      "updatedAt": "2026-12-30T04:22:25.846Z"
+    }
+  ],
+  "history": [
+    {
+      "id": "h1",
+      "type": "scan",
+      "name": "Aluminium",
+      "qty": 2,
+      "value": 360,
+      "group": "Today",
+      "time": "09:45 AM",
+      "ts": 1790680696667,
+      "userId": 1,
+      "unit": "kg"
+    },
+    {
+      "id": "h2",
+      "type": "inventory",
+      "name": "Copper",
+      "qty": 1.5,
+      "value": 1080,
+      "group": "Today",
+      "time": "08:30 AM",
+      "ts": 1790677096667,
+      "userId": 1,
+      "unit": "kg"
+    },
+    {
+      "id": "h3",
+      "type": "scan",
+      "name": "Plastic",
+      "qty": 1.5,
+      "value": 45,
+      "group": "Yesterday",
+      "time": "06:20 PM",
+      "ts": 1790597896667,
+      "userId": 1,
+      "unit": "kg"
+    },
+    {
+      "id": "h4",
+      "type": "transaction",
+      "name": "Aluminium",
+      "qty": 2,
+      "value": 360,
+      "group": "Today",
+      "time": "09:50 AM",
+      "ts": 1790681296667,
+      "userId": 1,
+      "unit": "kg"
+    }
+  ],
+  "notifications": [
+    {
+      "id": "n1",
+      "title": "New scan completed",
+      "body": "Aluminium detected with 94% confidence.",
+      "icon": "scan",
+      "read": false,
+      "ts": 1790684176667,
+      "userId": 1
+    },
+    {
+      "id": "n2",
+      "title": "Aluminium price updated",
+      "body": "Market rate moved to ₹180 / kg (+5.2%).",
+      "icon": "tag",
+      "read": false,
+      "ts": 1790680696667,
+      "userId": 1
+    },
+    {
+      "id": "n3",
+      "title": "Inventory reminder",
+      "body": "3 items haven't been reviewed this week.",
+      "icon": "box",
+      "read": false,
+      "ts": 1790677096667,
+      "userId": 1
+    },
+    {
+      "id": "n4",
+      "title": "Buyer interest received",
+      "body": "Green Scrap Traders viewed your Aluminium listing.",
+      "icon": "users",
+      "read": false,
+      "ts": 1790673496667,
+      "userId": 1
+    }
+  ],
+  "buyers": [
+    {
+      "id": "b1",
+      "name": "Green Scrap Traders",
+      "distance": "2.1 km away",
+      "materials": [
+        "Aluminium",
+        "Copper",
+        "Iron",
+        "Plastic"
+      ],
+      "rating": 4.5,
+      "reviews": 120,
+      "initials": "GS",
+      "phone": "+919876543210",
+      "isDirectory": true,
+      "userId": null,
+      "businessName": "Green Scrap Traders",
+      "address": "Chennai",
+      "notes": "Directory listing"
+    },
+    {
+      "id": "b2",
+      "name": "Shree Ram Recyclers",
+      "distance": "3.4 km away",
+      "materials": [
+        "Iron",
+        "Plastic",
+        "Paper",
+        "E-Waste"
+      ],
+      "rating": 4.2,
+      "reviews": 98,
+      "initials": "SR",
+      "phone": "+919876543211",
+      "isDirectory": true,
+      "userId": null,
+      "businessName": "Shree Ram Recyclers",
+      "address": "Chennai",
+      "notes": "Directory listing"
+    },
+    {
+      "id": "b3",
+      "name": "Eco Metal Buyers",
+      "distance": "4.6 km away",
+      "materials": [
+        "Copper",
+        "Aluminium",
+        "Brass"
+      ],
+      "rating": 4.7,
+      "reviews": 150,
+      "initials": "EM",
+      "phone": "+919876543212",
+      "isDirectory": true,
+      "userId": null,
+      "businessName": "Eco Metal Buyers",
+      "address": "Chennai",
+      "notes": "Directory listing"
+    },
+    {
+      "id": "b4",
+      "name": "Bright Scrap Centre",
+      "distance": "5.2 km away",
+      "materials": [
+        "All Metal",
+        "Plastic"
+      ],
+      "rating": 4.1,
+      "reviews": 75,
+      "initials": "BS",
+      "phone": "+919876543213",
+      "isDirectory": true,
+      "userId": null,
+      "businessName": "Bright Scrap Centre",
+      "address": "Chennai",
+      "notes": "Directory listing"
+    },
+    {
+      "id": "b5",
+      "name": "Metro Recyclers",
+      "distance": "6.0 km away",
+      "materials": [
+        "Paper",
+        "Plastic",
+        "E-Waste"
+      ],
+      "rating": 4.4,
+      "reviews": 64,
+      "initials": "MR",
+      "phone": "+919876543214",
+      "isDirectory": true,
+      "userId": null,
+      "businessName": "Metro Recyclers",
+      "address": "Chennai",
+      "notes": "Directory listing"
+    },
+    {
+      "id": "b6",
+      "name": "Greenline Materials",
+      "distance": "7.2 km away",
+      "materials": [
+        "Metal",
+        "Industrial Scrap"
+      ],
+      "rating": 4.6,
+      "reviews": 88,
+      "initials": "GL",
+      "phone": "+919876543215",
+      "isDirectory": true,
+      "userId": null,
+      "businessName": "Greenline Materials",
+      "address": "Chennai",
+      "notes": "Directory listing"
+    }
+  ],
+  "pricing": [
+    {
+      "material": "Aluminium",
+      "pricePerKg": 180,
+      "changePercent": null,
+      "trend": "flat",
+      "updatedAt": "2026-09-29T12:18:16.667Z",
+      "category": "Non-Ferrous Metal",
+      "unit": "kg",
+      "source": "configured"
+    },
+    {
+      "material": "Copper",
+      "pricePerKg": 720,
+      "changePercent": null,
+      "trend": "flat",
+      "updatedAt": "2026-09-29T12:18:16.668Z",
+      "category": "Non-Ferrous Metal",
+      "unit": "kg",
+      "source": "configured"
+    },
+    {
+      "material": "Iron",
+      "pricePerKg": 40,
+      "changePercent": null,
+      "trend": "flat",
+      "updatedAt": "2026-09-29T12:18:16.668Z",
+      "category": "Ferrous Metal",
+      "unit": "kg",
+      "source": "configured"
+    },
+    {
+      "material": "Brass",
+      "pricePerKg": 480,
+      "changePercent": null,
+      "trend": "flat",
+      "updatedAt": "2026-09-29T12:18:16.668Z",
+      "category": "Non-Ferrous Metal",
+      "unit": "kg",
+      "source": "configured"
+    },
+    {
+      "material": "Plastic",
+      "pricePerKg": 30,
+      "changePercent": null,
+      "trend": "flat",
+      "updatedAt": "2026-09-29T12:18:16.668Z",
+      "category": "Plastic",
+      "unit": "kg",
+      "source": "configured"
+    },
+    {
+      "material": "Paper",
+      "pricePerKg": 15,
+      "changePercent": null,
+      "trend": "flat",
+      "updatedAt": "2026-09-29T12:18:16.668Z",
+      "category": "Paper",
+      "unit": "kg",
+      "source": "configured"
+    },
+    {
+      "material": "E-Waste",
+      "category": "E-Waste",
+      "pricePerKg": 120,
+      "unit": "kg",
+      "source": "configured",
+      "changePercent": null,
+      "trend": "flat",
+      "updatedAt": "2026-12-30T04:22:25.518Z"
+    }
+  ],
+  "settings": [
+    {
+      "userId": 1,
+      "notifications": {
+        "pushScan": true,
+        "priceAlerts": true,
+        "invReminder": true,
+        "lowStockAlerts": true,
+        "transactionAlerts": true
+      },
+      "preferences": {
+        "language": "English",
+        "currency": "INR (₹)",
+        "unit": "kg",
+        "theme": "light"
+      },
+      "lowStockThresholds": {},
+      "receipt": {
+        "prefix": "SCR",
+        "footer": "Thank you for trading with us.",
+        "taxLabel": "",
+        "taxPercent": 0
+      }
+    },
+    {
+      "userId": 2,
+      "notifications": {
+        "pushScan": true,
+        "priceAlerts": true,
+        "invReminder": true,
+        "lowStockAlerts": true,
+        "transactionAlerts": true
+      },
+      "preferences": {
+        "language": "English",
+        "currency": "INR (₹)",
+        "unit": "kg",
+        "theme": "light"
+      },
+      "lowStockThresholds": {},
+      "receipt": {
+        "prefix": "SCR",
+        "footer": "Thank you for trading with us.",
+        "taxLabel": "",
+        "taxPercent": 0
+      }
+    },
+    {
+      "userId": 3,
+      "notifications": {
+        "pushScan": true,
+        "priceAlerts": true,
+        "invReminder": true,
+        "lowStockAlerts": true,
+        "transactionAlerts": true
+      },
+      "preferences": {
+        "language": "English",
+        "currency": "INR (₹)",
+        "unit": "kg",
+        "theme": "light"
+      },
+      "lowStockThresholds": {},
+      "receipt": {
+        "prefix": "SCR",
+        "footer": "Thank you for trading with us.",
+        "taxLabel": "",
+        "taxPercent": 0
+      }
+    }
+  ],
+  "messages": [],
+  "uploads": [],
+  "organizations": {
+    "3": {
+      "wasteRequests": [],
+      "settings": {
+        "organizationName": "NAYARUVI",
+        "adminName": "KAMALESH",
+        "email": "kamalesh@example.com",
+        "phone": "",
+        "address": ""
+      }
+    }
+  },
+  "transactions": [],
+  "calculations": [],
+  "suppliers": [],
+  "userPricing": {},
+  "priceHistory": [],
+  "idempotency": {},
+  "receiptSeq": {}
+}

@@ -1,0 +1,363 @@
+{
+  "users": [
+    {
+      "id": 1,
+      "name": "Aditya Kumar",
+      "role": "Scrap Manager",
+      "email": "admin@scrapit.com",
+      "password": "scrapit123",
+      "phone": "+91 98765 43210",
+      "business": "Kumar Scrap Traders",
+      "gst": "33ABCDE1234F1Z5",
+      "address": "123, Green Street, Chennai, Tamil Nadu – 600001"
+    },
+    {
+      "id": 2,
+      "name": "Karthik Balaji",
+      "role": "Scrap Manager",
+      "accountType": "individual",
+      "organizationName": "",
+      "email": "karthikbalaji912@gmail.com",
+      "password": "AAAAAA",
+      "phone": "",
+      "business": "",
+      "gst": "",
+      "address": ""
+    },
+    {
+      "id": 3,
+      "name": "KAMALESH",
+      "role": "Organization Admin",
+      "accountType": "organization",
+      "organizationName": "NAYARUVI",
+      "email": "kamalesh@example.com",
+      "password": "BBBBBB",
+      "phone": "",
+      "business": "NAYARUVI",
+      "gst": "",
+      "address": ""
+    }
+  ],
+  "tokens": {
+    "a38e4dec57fb0d99a5c4cef0f8249ed52a1d16ad2cc3d025": 3,
+    "aa8e7192d76c6f620bf4eb29e88ebbccfa3a30e7a97d090a": 1
+  },
+  "inventory": [
+    {
+      "id": "inv1",
+      "material": "Aluminium",
+      "category": "Metal",
+      "quantity": 2,
+      "pricePerKg": 180,
+      "estimatedValue": 360,
+      "date": "12 May 2026",
+      "image": null,
+      "confidence": 94
+    },
+    {
+      "id": "inv2",
+      "material": "Copper",
+      "category": "Metal",
+      "quantity": 1.5,
+      "pricePerKg": 720,
+      "estimatedValue": 1080,
+      "date": "10 May 2026",
+      "image": null,
+      "confidence": 92
+    },
+    {
+      "id": "inv3",
+      "material": "Iron",
+      "category": "Metal",
+      "quantity": 5,
+      "pricePerKg": 40,
+      "estimatedValue": 200,
+      "date": "08 May 2026",
+      "image": null,
+      "confidence": 90
+    },
+    {
+      "id": "inv4",
+      "material": "Plastic",
+      "category": "Plastic",
+      "quantity": 3,
+      "pricePerKg": 30,
+      "estimatedValue": 90,
+      "date": "07 May 2026",
+      "image": null,
+      "confidence": 91
+    },
+    {
+      "id": "inv5",
+      "material": "Paper",
+      "category": "Paper",
+      "quantity": 8,
+      "pricePerKg": 15,
+      "estimatedValue": 120,
+      "date": "05 May 2026",
+      "image": null,
+      "confidence": 89
+    }
+  ],
+  "history": [
+    {
+      "id": "h1",
+      "type": "scan",
+      "name": "Aluminium",
+      "qty": 2,
+      "value": 360,
+      "group": "Today",
+      "time": "09:45 AM",
+      "ts": 1790680696667
+    },
+    {
+      "id": "h2",
+      "type": "inventory",
+      "name": "Copper",
+      "qty": 1.5,
+      "value": 1080,
+      "group": "Today",
+      "time": "08:30 AM",
+      "ts": 1790677096667
+    },
+    {
+      "id": "h3",
+      "type": "scan",
+      "name": "Plastic",
+      "qty": 1.5,
+      "value": 45,
+      "group": "Yesterday",
+      "time": "06:20 PM",
+      "ts": 1790597896667
+    },
+    {
+      "id": "h4",
+      "type": "transaction",
+      "name": "Aluminium",
+      "qty": 2,
+      "value": 360,
+      "group": "Today",
+      "time": "09:50 AM",
+      "ts": 1790681296667
+    }
+  ],
+  "notifications": [
+    {
+      "id": "n1",
+      "title": "New scan completed",
+      "body": "Aluminium detected with 94% confidence.",
+      "icon": "scan",
+      "read": false,
+      "ts": 1790684176667
+    },
+    {
+      "id": "n2",
+      "title": "Aluminium price updated",
+      "body": "Market rate moved to ₹180 / kg (+5.2%).",
+      "icon": "tag",
+      "read": false,
+      "ts": 1790680696667
+    },
+    {
+      "id": "n3",
+      "title": "Inventory reminder",
+      "body": "3 items haven't been reviewed this week.",
+      "icon": "box",
+      "read": false,
+      "ts": 1790677096667
+    },
+    {
+      "id": "n4",
+      "title": "Buyer interest received",
+      "body": "Green Scrap Traders viewed your Aluminium listing.",
+      "icon": "users",
+      "read": false,
+      "ts": 1790673496667
+    }
+  ],
+  "buyers": [
+    {
+      "id": "b1",
+      "name": "Green Scrap Traders",
+      "distance": "2.1 km away",
+      "materials": [
+        "Aluminium",
+        "Copper",
+        "Iron",
+        "Plastic"
+      ],
+      "rating": 4.5,
+      "reviews": 120,
+      "initials": "GS",
+      "phone": "+919876543210"
+    },
+    {
+      "id": "b2",
+      "name": "Shree Ram Recyclers",
+      "distance": "3.4 km away",
+      "materials": [
+        "Iron",
+        "Plastic",
+        "Paper",
+        "E-Waste"
+      ],
+      "rating": 4.2,
+      "reviews": 98,
+      "initials": "SR",
+      "phone": "+919876543211"
+    },
+    {
+      "id": "b3",
+      "name": "Eco Metal Buyers",
+      "distance": "4.6 km away",
+      "materials": [
+        "Copper",
+        "Aluminium",
+        "Brass"
+      ],
+      "rating": 4.7,
+      "reviews": 150,
+      "initials": "EM",
+      "phone": "+919876543212"
+    },
+    {
+      "id": "b4",
+      "name": "Bright Scrap Centre",
+      "distance": "5.2 km away",
+      "materials": [
+        "All Metal",
+        "Plastic"
+      ],
+      "rating": 4.1,
+      "reviews": 75,
+      "initials": "BS",
+      "phone": "+919876543213"
+    },
+    {
+      "id": "b5",
+      "name": "Metro Recyclers",
+      "distance": "6.0 km away",
+      "materials": [
+        "Paper",
+        "Plastic",
+        "E-Waste"
+      ],
+      "rating": 4.4,
+      "reviews": 64,
+      "initials": "MR",
+      "phone": "+919876543214"
+    },
+    {
+      "id": "b6",
+      "name": "Greenline Materials",
+      "distance": "7.2 km away",
+      "materials": [
+        "Metal",
+        "Industrial Scrap"
+      ],
+      "rating": 4.6,
+      "reviews": 88,
+      "initials": "GL",
+      "phone": "+919876543215"
+    }
+  ],
+  "pricing": [
+    {
+      "material": "Aluminium",
+      "pricePerKg": 180,
+      "changePercent": 5.2,
+      "trend": "up",
+      "updatedAt": "2026-09-29T12:18:16.667Z"
+    },
+    {
+      "material": "Copper",
+      "pricePerKg": 720,
+      "changePercent": 3.1,
+      "trend": "up",
+      "updatedAt": "2026-09-29T12:18:16.668Z"
+    },
+    {
+      "material": "Iron",
+      "pricePerKg": 40,
+      "changePercent": -1,
+      "trend": "down",
+      "updatedAt": "2026-09-29T12:18:16.668Z"
+    },
+    {
+      "material": "Brass",
+      "pricePerKg": 480,
+      "changePercent": 2.3,
+      "trend": "up",
+      "updatedAt": "2026-09-29T12:18:16.668Z"
+    },
+    {
+      "material": "Plastic",
+      "pricePerKg": 30,
+      "changePercent": 1.4,
+      "trend": "up",
+      "updatedAt": "2026-09-29T12:18:16.668Z"
+    },
+    {
+      "material": "Paper",
+      "pricePerKg": 15,
+      "changePercent": -0.5,
+      "trend": "down",
+      "updatedAt": "2026-09-29T12:18:16.668Z"
+    }
+  ],
+  "settings": [
+    {
+      "userId": 1,
+      "notifications": {
+        "pushScan": true,
+        "priceAlerts": true,
+        "invReminder": true
+      },
+      "preferences": {
+        "language": "English",
+        "currency": "INR (₹)",
+        "unit": "kg"
+      }
+    },
+    {
+      "userId": 2,
+      "notifications": {
+        "pushScan": true,
+        "priceAlerts": true,
+        "invReminder": true
+      },
+      "preferences": {
+        "language": "English",
+        "currency": "INR (₹)",
+        "unit": "kg"
+      }
+    },
+    {
+      "userId": 3,
+      "notifications": {
+        "pushScan": true,
+        "priceAlerts": true,
+        "invReminder": true
+      },
+      "preferences": {
+        "language": "English",
+        "currency": "INR (₹)",
+        "unit": "kg"
+      }
+    }
+  ],
+  "messages": [],
+  "uploads": [],
+  "organizations": {
+    "3": {
+      "wasteRequests": [],
+      "settings": {
+        "organizationName": "NAYARUVI",
+        "adminName": "KAMALESH",
+        "email": "kamalesh@example.com",
+        "phone": "",
+        "address": ""
+      }
+    }
+  }
+}
